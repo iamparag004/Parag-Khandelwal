@@ -1,0 +1,6 @@
+{
+  "name": "Voice AI Assessor",
+  "description": "An interactive assessment tool to evaluate and score banking AI-powered voice assistants and smart IVR systems using structured maturity parameters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
